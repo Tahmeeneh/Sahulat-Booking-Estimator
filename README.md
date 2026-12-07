@@ -1,7 +1,7 @@
 # 🏠 Sahulat – Smart Booking Cost Estimator
 
 ## About the Project
-Sahulat is a beginner-friendly Python project developed for FemHack. It helps Pakistani households estimate the cost of everyday services in PKR.
+Sahulat is a beginner-friendly Python project. It helps Pakistani households estimate the cost of everyday services in PKR.
 
 ## Features
 - Select a household service.
